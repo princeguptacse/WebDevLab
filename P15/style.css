@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 1rem; font-family: system-ui, sans-serif; background: #0f172a; }
+
+.card {
+  width: min(100%, 340px);
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  animation: fade-up .8s ease-out both;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+/* :focus-within gives keyboard users the same effect as hover */
+.card:hover, .card:focus-within { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(59, 130, 246, .45); }
+
+.banner { height: 140px; background: linear-gradient(120deg, #2563eb, #7c3aed, #db2777); background-size: 200% 200%; animation: shift 6s ease infinite; }
+.content { padding: 1.25rem; }
+h1 { margin: 0 0 .5rem; font-size: 1.4rem; }
+ul { display: flex; gap: .5rem; padding: 0; list-style: none; }
+li { background: #e0e7ff; padding: .25rem .75rem; border-radius: 99px; font-size: .85rem; }
+
+.button { display: inline-block; padding: .75rem 1.25rem; border-radius: 8px; background: #1d4ed8; color: #fff; text-decoration: none; transition: background-color .3s ease, transform .2s ease; }
+.button:hover { background: #6d28d9; transform: scale(1.05); }
+.button:focus-visible { background: #6d28d9; outline: 3px solid #f59e0b; outline-offset: 3px; }
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shift {
+  0%, 100% { background-position: 0% 50%; }
+  50%      { background-position: 100% 50%; }
+}
+
+/* Respect the user's reduced-motion setting */
+@media (prefers-reduced-motion: reduce) {
+  .card, .banner, .button { animation: none; transition: none; }
+  .card:hover, .card:focus-within, .button:hover { transform: none; }
+}
