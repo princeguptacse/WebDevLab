@@ -1,6 +1,4 @@
-// P16: reusable string-manipulation functions
 
-// "  pRiNcE   kUMAR " -> "Prince Kumar"
 function formatName(name) {
   return name
     .trim()
@@ -9,7 +7,6 @@ function formatName(name) {
     .join(" ");
 }
 
-// "My First Web Project!" -> "my-first-web-project"
 function createSlug(title) {
   return title
     .toLowerCase()
@@ -18,16 +15,12 @@ function createSlug(title) {
     .replace(/[\s-]+/g, "-")
     .replace(/^-|-$/g, "");
 }
-
-// Cuts long text and adds "..." (result is never longer than maxLength)
 function truncateText(text, maxLength = 30) {
   if (text.length <= maxLength) return text;
   if (maxLength <= 3) return text.slice(0, maxLength);
   return `${text.slice(0, maxLength - 3).trimEnd()}...`;
 }
 
-// "student@example.com" -> "s*****t@example.com"
-function maskEmail(email) {
   const parts = email.split("@");
   if (parts.length !== 2 || !parts[0] || !parts[1]) return "Invalid email";
   const [user, domain] = parts;
