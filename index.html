@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebDevLab — Practicals P01–P17 | Prince Gupta</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --indigo: #6366f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 6%;
+    }
+    header {
+      max-width: 1000px;
+      margin: 0 auto 32px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    h1 { font-size: 32px; margin-bottom: 6px; }
+    p { color: var(--muted); }
+    .grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .tag {
+      font-family: ui-monospace, monospace;
+      font-size: 12px;
+      color: var(--accent);
+    }
+    .card h2 { font-size: 17px; }
+    .card p { font-size: 13.5px; }
+    .links { display: flex; gap: 10px; margin-top: 6px; }
+    a.btn {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--indigo);
+      color: #fff;
+    }
+    a.btn.ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Web Development Lab (P01–P17)</h1>
+    <p>Bosscoder School of Technology · By <a href="https://github.com/princeguptacse" style="color: var(--accent);">Prince Gupta</a></p>
+  </header>
+  <main class="grid">
+    <article class="card"><span class="tag">P05</span><h2>Semantic Bio Page</h2><p>Clean semantic HTML bio structure.</p><div class="links"><a class="btn" href="./P05/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P05">Code</a></div></article>
+    <article class="card"><span class="tag">P06</span><h2>Semantic Portfolio Structure</h2><p>Full multi-section portfolio HTML layout.</p><div class="links"><a class="btn" href="./P06/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P06">Code</a></div></article>
+    <article class="card"><span class="tag">P07</span><h2>CSS Design Tokens &amp; Typography</h2><p>Custom properties and typographic hierarchy.</p><div class="links"><a class="btn" href="./P07/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P07">Code</a></div></article>
+    <article class="card"><span class="tag">P08</span><h2>Sticky Navbar &amp; Overlay</h2><p>CSS positioning for sticky navigation and overlays.</p><div class="links"><a class="btn" href="./P08/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P08">Code</a></div></article>
+    <article class="card"><span class="tag">P09</span><h2>Flexbox Navbar &amp; Cards</h2><p>Responsive navigation and Flexbox card grid.</p><div class="links"><a class="btn" href="./P09/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P09">Code</a></div></article>
+    <article class="card"><span class="tag">P10</span><h2>Advanced Flexbox Header &amp; Footer</h2><p>Multi-column Flexbox layout patterns.</p><div class="links"><a class="btn" href="./P10/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P10">Code</a></div></article>
+    <article class="card"><span class="tag">P11</span><h2>CSS Grid Newspaper Layout</h2><p>Three-column editorial layout with CSS Grid.</p><div class="links"><a class="btn" href="./P11/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P11">Code</a></div></article>
+    <article class="card"><span class="tag">P12</span><h2>Advanced CSS Grid Portfolio</h2><p>Responsive portfolio project grid system.</p><div class="links"><a class="btn" href="./P12/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P12">Code</a></div></article>
+    <article class="card"><span class="tag">P13</span><h2>Flexbox vs CSS Grid</h2><p>Shared layout comparison across both models.</p><div class="links"><a class="btn" href="./P13/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P13">Code</a></div></article>
+    <article class="card"><span class="tag">P14</span><h2>Mobile-First Responsive Page</h2><p>Responsive projects showcase with custom SVG.</p><div class="links"><a class="btn" href="./P14/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P14">Code</a></div></article>
+    <article class="card"><span class="tag">P15</span><h2>Animated Portfolio Card</h2><p>CSS transitions and animated card styling.</p><div class="links"><a class="btn" href="./P15/">Live Demo</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P15">Code</a></div></article>
+    <article class="card"><span class="tag">P16–P17</span><h2>JavaScript Utilities</h2><p>String slug helpers &amp; array transformations.</p><div class="links"><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P16">P16 Code</a><a class="btn ghost" href="https://github.com/princeguptacse/WebDevLab/tree/main/P17">P17 Code</a></div></article>
+  </main>
+</body>
+</html>
