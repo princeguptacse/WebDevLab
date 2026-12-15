@@ -4,6 +4,7 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
@@ -61,14 +62,14 @@ Each practical is maintained in its own folder with the relevant source code and
 | P12 | Portfolio projects grid with advanced CSS Grid | [P12](./P12) | [View](https://princeguptacse.github.io/WebDevLab/P12/) |
 | P13 | Choosing between Flexbox and Grid for a shared layout | [P13](./P13) | [View](https://princeguptacse.github.io/WebDevLab/P13/) |
 
-### Additional Practicals
+### Module 4: Responsive UI, Animation & JavaScript
 
-| # | Practical | Folder |
-|---|---|---|
-| P14 | Description to be added | [P14](./P14) |
-| P15 | Description to be added | [P15](./P15) |
-| P16 | Description to be added | [P16](./P16) |
-| P17 | Description to be added | [P17](./P17) |
+| # | Practical | Folder | Live Demo |
+|---|---|---|---|
+| P14 | Mobile-first responsive projects page | [P14](./P14) | [View](https://princeguptacse.github.io/WebDevLab/P14/) |
+| P15 | Animated portfolio project card with CSS transitions | [P15](./P15) | [View](https://princeguptacse.github.io/WebDevLab/P15/) |
+| P16 | JavaScript string formatting &amp; URL slug utilities (`stringFunctions.js`) | [P16](./P16) | — |
+| P17 | JavaScript array methods (`map`, `filter`) for project tracking (`portfolio.js`) | [P17](./P17) | — |
 
 ---
 
